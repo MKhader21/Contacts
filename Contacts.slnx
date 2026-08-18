@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../BussinessTier/BussinessTier.csproj" />
+  <Project Path="../DataAccessTier/DataAccessTier.csproj" />
+  <Project Path="Contacts.csproj" />
+</Solution>
